@@ -8,11 +8,15 @@
       <text class="text-white text-[40px]">{{ title }}</text>
       <view class="text-white title w-[20px]">123</view>
     </view>
+    <RebornButton>
+      <text>123</text>
+    </RebornButton>
   </view>
 </template>
 
 <script setup lang="ts">
 import { ref } from 'vue'
+import RebornButton from '@/components/reborn-button/RebornButton.vue'
 const title = ref('Hello')
 </script>
 

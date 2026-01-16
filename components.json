@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "componentsDir": "src/components",
+  "libDir": "src/lib",
+  "composablesDir": "src/composables",
+  "aliasSymbol": "@",
+  "registry": "builtin"
+}

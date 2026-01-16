@@ -56,6 +56,24 @@ importers:
       '@dcloudio/uni-quickapp-webview':
         specifier: 3.0.0-4080420251103001
         version: 3.0.0-4080420251103001(postcss@8.5.6)(rollup@4.55.1)(vue@3.5.26(typescript@4.9.5))
+      '@weapp-tailwindcss/merge':
+        specifier: ^2.1.3
+        version: 2.1.3
+      '@weapp-tailwindcss/runtime':
+        specifier: ^0.1.3
+        version: 0.1.3
+      '@weapp-tailwindcss/variants':
+        specifier: ^0.1.4
+        version: 0.1.4(tailwind-merge@3.4.0)(tailwindcss@4.1.18)
+      clsx:
+        specifier: ^2.1.1
+        version: 2.1.1
+      tailwind-merge:
+        specifier: ^3.4.0
+        version: 3.4.0
+      tailwind-variants:
+        specifier: ^3.2.2
+        version: 3.2.2(tailwind-merge@3.4.0)(tailwindcss@4.1.18)
       vue:
         specifier: ^3.4.21
         version: 3.5.26(typescript@4.9.5)
@@ -1987,6 +2005,9 @@ packages:
   '@weapp-tailwindcss/logger@1.1.0':
     resolution: {integrity: sha512-zBkMZG19rIa2slcGIplJFzwiFSvdt+3YIjaCMeU8ePNHPDbVb9f/s4ZMHRXfIOL3OI+1bb01j6dYxef5VdWbkg==}
 
+  '@weapp-tailwindcss/merge@2.1.3':
+    resolution: {integrity: sha512-ouR8UEVOwRZ6CRXgISIh15it1JZ8CZTr/uFg83b243FCDJc9qv8idtU+uJIbAF7zbgV+6kocNaOx2L/fnHIXqw==}
+
   '@weapp-tailwindcss/postcss-calc@1.0.0':
     resolution: {integrity: sha512-dPqVfhVsj48ii0AGhkIDh9ox1KusYx4UBGe82TNxUJYc3uIJXziOZt2RWw0VeYB29+GmHOb5WwJX2dVLNoab6A==}
     engines: {node: ^18.12 || ^20.9 || >=22.0}
@@ -1996,8 +2017,14 @@ packages:
   '@weapp-tailwindcss/postcss@2.1.0':
     resolution: {integrity: sha512-c4Jw8IB+4wHWpCJ0cKm0dC1sXWPCwsXhRLulM7E1nvgYjFxa5dM/9mLkc6PoaVwghYC2UB4J8P4YIhg3yfJS6A==}
 
+  '@weapp-tailwindcss/runtime@0.1.3':
+    resolution: {integrity: sha512-y5hpHmEHwwj7+SUErblgC+e7k18XfLm5kZ32nBtVthg0WjyZjmStxCAX6RrHIiDmi5PjtlWJYbkYvRqcbz7ZnQ==}
+
   '@weapp-tailwindcss/shared@1.1.1':
     resolution: {integrity: sha512-xgh5n9gLJ5AWC5rr65aCSt+TvIL7DC3TLm8bo7/2i4hPgLOCJYYxu3RQQYz7LBIVhmM8YoohT8r9EAF5fnOzTw==}
+
+  '@weapp-tailwindcss/variants@0.1.4':
+    resolution: {integrity: sha512-0x2GFvgJslhyeBzhTcnHM/rCPL5JKUU/rSHvuB1sD7cMNPBlkDQXgzOHe4Jb8/YnjstVN8QZCDiudtBxRp3IfQ==}
 
   abab@2.0.6:
     resolution: {integrity: sha512-j2afSsaIENvHZN2B8GOpF566vZ5WVk5opAiMTvWgaQT8DkbOqsTfvNAvHoRGU2zzP8cPoqys+xHTRDWW8L+/BA==}
@@ -2270,6 +2297,10 @@ packages:
 
   cliui@7.0.4:
     resolution: {integrity: sha512-OcRE68cOsVMXp1Yvonl/fzkQOyjLSu/8bhPDfQt0e0/Eb283TKP20Fs2MqoPsr9SwA595rRCA+QMzYc9nBP+JQ==}
+
+  clsx@2.1.1:
+    resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
+    engines: {node: '>=6'}
 
   co@4.6.0:
     resolution: {integrity: sha512-QVb0dM5HvG+uaxitm8wONl7jltx8dqhfU33DcqtOZcLSVIKSDDLDi7+0LbAKiyI8hD9u42m2YxXSkMGWThaecQ==}
@@ -4091,6 +4122,19 @@ packages:
 
   systemjs@6.15.1:
     resolution: {integrity: sha512-Nk8c4lXvMB98MtbmjX7JwJRgJOL8fluecYCfCeYBznwmpOs8Bf15hLM6z4z71EDAhQVrQrI+wt1aLWSXZq+hXA==}
+
+  tailwind-merge@3.4.0:
+    resolution: {integrity: sha512-uSaO4gnW+b3Y2aWoWfFpX62vn2sR3skfhbjsEnaBI81WD1wBLlHZe5sWf0AqjksNdYTbGBEd0UasQMT3SNV15g==}
+
+  tailwind-variants@3.2.2:
+    resolution: {integrity: sha512-Mi4kHeMTLvKlM98XPnK+7HoBPmf4gygdFmqQPaDivc3DpYS6aIY6KiG/PgThrGvii5YZJqRsPz0aPyhoFzmZgg==}
+    engines: {node: '>=16.x', pnpm: '>=7.x'}
+    peerDependencies:
+      tailwind-merge: '>=3.0.0'
+      tailwindcss: '*'
+    peerDependenciesMeta:
+      tailwind-merge:
+        optional: true
 
   tailwindcss-config@1.1.3:
     resolution: {integrity: sha512-7AN01Cwz2vd/vl6nKwoR0y/KlgpbKBREp1Q+MHJw8QF53AueVRFgU2Cqq0yhIQ4nC2wGvEJtlBCTeKYPX3TCXQ==}
@@ -7203,6 +7247,12 @@ snapshots:
       consola: 3.4.2
       picocolors: 1.1.1
 
+  '@weapp-tailwindcss/merge@2.1.3':
+    dependencies:
+      '@weapp-core/escape': 6.0.1
+      '@weapp-tailwindcss/runtime': 0.1.3
+      tailwind-merge: 3.4.0
+
   '@weapp-tailwindcss/postcss-calc@1.0.0(postcss@8.5.6)':
     dependencies:
       postcss: 8.5.6
@@ -7221,9 +7271,23 @@ snapshots:
       postcss-selector-parser: 7.1.1
       postcss-value-parser: 4.2.0
 
+  '@weapp-tailwindcss/runtime@0.1.3':
+    dependencies:
+      '@weapp-core/escape': 6.0.1
+      clsx: 2.1.1
+
   '@weapp-tailwindcss/shared@1.1.1':
     dependencies:
       pathe: 2.0.3
+
+  '@weapp-tailwindcss/variants@0.1.4(tailwind-merge@3.4.0)(tailwindcss@4.1.18)':
+    dependencies:
+      '@weapp-tailwindcss/merge': 2.1.3
+      '@weapp-tailwindcss/runtime': 0.1.3
+      tailwind-variants: 3.2.2(tailwind-merge@3.4.0)(tailwindcss@4.1.18)
+    transitivePeerDependencies:
+      - tailwind-merge
+      - tailwindcss
 
   abab@2.0.6: {}
 
@@ -7542,6 +7606,8 @@ snapshots:
       string-width: 4.2.3
       strip-ansi: 6.0.1
       wrap-ansi: 7.0.0
+
+  clsx@2.1.1: {}
 
   co@4.6.0: {}
 
@@ -9600,6 +9666,14 @@ snapshots:
   symbol-tree@3.2.4: {}
 
   systemjs@6.15.1: {}
+
+  tailwind-merge@3.4.0: {}
+
+  tailwind-variants@3.2.2(tailwind-merge@3.4.0)(tailwindcss@4.1.18):
+    dependencies:
+      tailwindcss: 4.1.18
+    optionalDependencies:
+      tailwind-merge: 3.4.0
 
   tailwindcss-config@1.1.3:
     dependencies:
